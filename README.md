@@ -6,24 +6,24 @@ Inspired by [SlapMac](https://slapmac.com) — but for your coding agent.
 
 ## Install
 
-### Claude Code
-
 ```bash
-# One-liner install:
-mkdir -p ~/.claude/skills/slap && curl -o ~/.claude/skills/slap/SKILL.md https://raw.githubusercontent.com/pantaovay/slap-agent/master/SKILL.md
+npx skills add pantaovay/slap-agent
 ```
 
-Or manually: copy `SKILL.md` to `~/.claude/skills/slap/SKILL.md`
+This works with Claude Code, Codex, Cursor, OpenCode, and [40+ other agents](https://github.com/vercel-labs/skills#available-agents).
 
-### Codex
+### Options
 
 ```bash
-mkdir -p ~/.agents/skills/slap && cp SKILL.md ~/.agents/skills/slap/SKILL.md
+# Install globally (available across all projects)
+npx skills add pantaovay/slap-agent -g
+
+# Install to a specific agent
+npx skills add pantaovay/slap-agent -a claude-code
+
+# Non-interactive
+npx skills add pantaovay/slap-agent -g -a claude-code -y
 ```
-
-### Other Agents
-
-Copy `SKILL.md` into your agent's skill directory per its documentation.
 
 ## Usage
 
